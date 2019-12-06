@@ -1,4 +1,4 @@
-### ## # Welcome to the roboteam_ai wiki!
+# Welcome to the roboteam_ai wiki!
 
 If you want to test, please install and build gtest using the following instructions:
 
