@@ -1,6 +1,7 @@
-# Welcome to the roboteam_ai wiki!
+## Welcome to the roboteam_ai wiki!
 
-If you want to test, please install and build gtest using the following instructions:
+# Setting up Google Test
+If you want to run tests, please install and build gtest using the following instructions:
 
 `sudo apt install libgtest-dev cmake` <br>
 `cd /usr/src/gtest`<br>
