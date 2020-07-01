@@ -10,5 +10,5 @@ Code base documentation is very important when writing code, because:
 * Your code could stay in the RoboTeam repositories for more than 5 years, when you are long gone from the RoboTeam. The software developers in that team however should understand your code. And every year that passes knowledge about the code base is lost which is kept by proper documentation.
 
 ## How?
-
+Keep in mind that documentation is different than comments. Comments are placed between code lines in the source file, whereas documentation is placed in the header file before function and class definitions. Code should be self-explanatory in general 
 
