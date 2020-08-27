@@ -1,5 +1,3 @@
-# WorldData # 
-
 ## General ##
 [WorldData]() itself is just a representation of the current world. It receives data from [roboteam_world](http://://github.com/roboteamtwente/roboteam_world) and transforms it into a WorldData structure.
 
