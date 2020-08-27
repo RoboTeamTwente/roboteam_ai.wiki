@@ -1,14 +1,14 @@
 [Home](https://github.com/RoboTeamTwente/roboteam_ai/wiki/Home)
 
-[Setup (roboteam_suite readme](https://github.com/RoboTeamTwente/roboteam_suite/blob/master/README.md)
+[Setup (roboteam_suite readme)](https://github.com/RoboTeamTwente/roboteam_suite/blob/master/README.md)
 
-STP
+**STP**
   * [STP Overview](https://github.com/RoboTeamTwente/roboteam_ai/wiki/STP-structure-overview)
 
-Path Planning
+**Path Planning**
   * [Path Planning](https://github.com/RoboTeamTwente/roboteam_ai/wiki/path-planning)
 
-Important files
+**Important files**
   * [World](https://github.com/RoboTeamTwente/roboteam_ai/wiki/World)
   * [World Data](https://github.com/RoboTeamTwente/roboteam_ai/wiki/World-Data)
   * [World Views](https://github.com/RoboTeamTwente/roboteam_ai/wiki/World-Views)
