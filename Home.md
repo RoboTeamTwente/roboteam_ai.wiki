@@ -1,7 +1,7 @@
 # Welcome to the roboteam_ai wiki!
 
 ## Setup of roboteam_ai
-For setting up roboteam ai, use the tutorial in the Readme.md of [roboteam_suite](https://github.com/RoboTeamTwente/roboteam_suite)
+For setting up roboteam ai, use the tutorial in the Readme.md of [roboteam_suite](https://github.com/RoboTeamTwente/roboteam_suite).
 
 ## Documentation of some important files
 [World](wiki/World)
