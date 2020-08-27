@@ -1,4 +1,4 @@
-# STP
+## General
 STP stands for Skill Tactic Play. It's nice. The goal ( :D ) is to divide robot behaviour into small, reusable, testable blocks that can be used to create more complex behaviour, as well as create a maintainable system design where each layer has a single clear responsibility. Keep in mind that this wiki is a WIP, the structure is still being adjusted whenever it is discovered that something does not fit.
 
 ## Skill
