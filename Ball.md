@@ -1,5 +1,3 @@
-# Ball #
-
 ## General ##
 The structure that represents the ball, it really just
 serves the purpose of representing the ball. Things like position and velocity are represented in it.
