@@ -1,5 +1,3 @@
-# Robot #
-
 ## General ##
 The structure that represents a robot, it represents the team it's on, and some constants. POD.
 
