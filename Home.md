@@ -3,6 +3,12 @@
 ## Setup of roboteam_ai
 For setting up roboteam ai, use the tutorial in the Readme.md of [roboteam_suite](https://github.com/RoboTeamTwente/roboteam_suite).
 
+## Documentation for STP
+[STP Overview](wiki/STP-structure-overview)
+
+## Documentation for Path Planning
+[Path Planning](wiki/path-planning)
+
 ## Documentation of some important files
 [World](wiki/World)
 
@@ -13,6 +19,3 @@ For setting up roboteam ai, use the tutorial in the Readme.md of [roboteam_suite
 [Robot](wiki/Robot)
 
 [Ball](wiki/Ball)
-
-## Documentation for STP
-[STP Overview](wiki/STP-structure-overview)
