@@ -11,5 +11,3 @@
 [Robot](wiki/Robot)
 
 [Ball](wiki/Ball)
-
-### Setting up roboteam_ai
