@@ -1,5 +1,3 @@
-# Views #
-
 ## General ##
 The views are to their associated POD types what `std::string_view` is to `std::string`.
 
