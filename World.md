@@ -1,5 +1,3 @@
-# World #
-
 ## General ##
 [World](https://github.com/RoboTeamTwente/roboteam_ai/blob/development/include/roboteam_ai/world_new/World.hpp#L36) by itself is a very interesting conversation, because we don't just have a single world.
 We have two worlds, one called [roboteam_world](http://github.com/roboteamtwente/roboteam_world), and one that we refer 
