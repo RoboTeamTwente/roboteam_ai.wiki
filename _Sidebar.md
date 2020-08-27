@@ -1,5 +1,5 @@
   * [Home](https://github.com/RoboTeamTwente/roboteam_ai/wiki/Home)
-  * [Setup](https://github.com/RoboTeamTwente/roboteam_suite/blob/master/README.md)
+  * [Setup (roboteam_suite readme](https://github.com/RoboTeamTwente/roboteam_suite/blob/master/README.md)
   * STP
     * [STP Overview](https://github.com/RoboTeamTwente/roboteam_ai/wiki/STP-structure-overview)
   * Path Planning
