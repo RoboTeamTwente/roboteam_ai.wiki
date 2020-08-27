@@ -1,4 +1,4 @@
-# Path Planning Module
+## General
 The purpose of this module is to compute a path for each robot, that manages to avoid obstacles (other robots, the defense area, staying inside the field, etc.) and, using velocity control, have the robot reach its destination as fast as possible. The structure is divided into multiple parts:
 * Path Planning;
 * Path Tracking;
