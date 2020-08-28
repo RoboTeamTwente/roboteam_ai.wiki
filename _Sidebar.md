@@ -1,6 +1,6 @@
 [Home](https://github.com/RoboTeamTwente/roboteam_ai/wiki/Home)
 
-[Setup (roboteam_suite readme)](https://github.com/RoboTeamTwente/roboteam_suite/blob/master/README.md)
+[Setup (roboteam_suite installation)](https://github.com/RoboTeamTwente/roboteam_suite#installation)
 
 **STP**
   * [STP Overview](https://github.com/RoboTeamTwente/roboteam_ai/wiki/STP-structure-overview)
