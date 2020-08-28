@@ -1,7 +1,7 @@
 # Welcome to the roboteam_ai wiki!
 
 ## Setup of roboteam_ai
-For setting up roboteam ai, use the readme of roboteam_suite: [roboteam_suite readme](https://github.com/RoboTeamTwente/roboteam_suite/blob/master/README.md).
+For setting up roboteam ai, use the readme of roboteam_suite: [roboteam_suite installation guide](https://github.com/RoboTeamTwente/roboteam_suite#installation).
 
 ## Documentation for STP
 [STP Overview](wiki/STP-structure-overview)
