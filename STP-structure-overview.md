@@ -1,5 +1,6 @@
 ## General
 STP stands for Skill Tactic Play. It's nice. The goal ( :D ) is to divide robot behaviour into small, reusable, testable blocks that can be used to create more complex behaviour, as well as create a maintainable system design where each layer has a single clear responsibility. Keep in mind that this wiki is a WIP, the structure is still being adjusted whenever it is discovered that something does not fit.
+Nee
 
 ## Skill
 A skill is an atomic class. It encapsulates a "basic" robot behaviour, like kick or go to position. Skills return Status::Success or Status::Running. They never fail. They use the structure STPInfo to receive the data the skill needs to execute, like what dribbler speed it should run at. It does not calculate anything by itself.
